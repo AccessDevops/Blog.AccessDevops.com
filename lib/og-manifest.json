@@ -11,6 +11,7 @@
   "list-pagination-1000-pages": true,
   "multipart-5mb-floor-10000-parts": true,
   "parallel-parts-vs-single-stream": true,
+  "path-style-versus-virtual-hosted": true,
   "presigned-post-enforce-size-content-type": true,
   "presigned-url-leakage": true,
   "presigned-url-seven-day-ceiling": true,
