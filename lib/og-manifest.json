@@ -4,6 +4,7 @@
   "assumerole-chaining-one-hour-ceiling": true,
   "block-public-access-four-switches": true,
   "bucket-policy-allow-still-denied": true,
+  "conditional-and-range-header-inconsistencies": true,
   "crc64nvme-new-integrity-default": true,
   "etag-is-not-md5-on-multipart": true,
   "incomplete-multipart-storage-leak": true,
