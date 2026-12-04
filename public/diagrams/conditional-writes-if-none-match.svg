@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520">
+<rect width="980" height="520" fill="#FFFFFF"/>
+<text x="40" y="40" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#020817">One conditional PUT, three answers</text>
+<text x="40" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#64748B">PUT /bucket/lock.json   If-None-Match: *</text>
+<rect x="40" y="92" width="280" height="148" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="58" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">key absent, store honours it</text>
+<text x="58" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#2563EB">200</text>
+<text x="58" y="192" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">the writer owns the key</text>
+<text x="58" y="211" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">no second request was needed</text>
+<rect x="350" y="92" width="280" height="148" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="368" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">key present, store honours it</text>
+<text x="368" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#2563EB">412</text>
+<text x="368" y="192" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">PreconditionFailed</text>
+<text x="368" y="211" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">the writer reads the owner</text>
+<text x="368" y="230" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">and backs off with jitter</text>
+<rect x="660" y="92" width="280" height="148" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="660" y="92" width="3" height="148" rx="1.5" fill="#2563EB"/>
+<text x="678" y="118" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">store ignores the header</text>
+<text x="678" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#2563EB">200</text>
+<text x="678" y="192" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">the object is replaced</text>
+<text x="678" y="211" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">no error, no retry,</text>
+<text x="678" y="230" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">one writer's work is gone</text>
+<text x="660" y="262" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">the dangerous answer: 200, not 412</text>
+<text x="40" y="300" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#020817">Taking the lock without a race</text>
+<rect x="40" y="318" width="205" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<circle cx="57" cy="338" r="9" fill="#FFFFFF" stroke="#2563EB"/>
+<text x="54" y="342" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">1</text>
+<text x="74" y="342" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#020817">A: PUT If-None-Match: *</text>
+<text x="54" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#64748B">200 — A owns it</text>
+<line x1="247" y1="361" x2="274" y2="361" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M274 357.5 L281 361 L274 364.5 Z" fill="#64748B"/>
+<rect x="285" y="318" width="205" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<circle cx="302" cy="338" r="9" fill="#FFFFFF" stroke="#2563EB"/>
+<text x="299" y="342" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">2</text>
+<text x="319" y="342" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#020817">B: PUT If-None-Match: *</text>
+<text x="299" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#64748B">412 — refused</text>
+<line x1="492" y1="361" x2="519" y2="361" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M519 357.5 L526 361 L519 364.5 Z" fill="#64748B"/>
+<rect x="530" y="318" width="205" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<circle cx="547" cy="338" r="9" fill="#FFFFFF" stroke="#2563EB"/>
+<text x="544" y="342" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">3</text>
+<text x="564" y="342" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#020817">B: HEAD, read the owner</text>
+<text x="544" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#64748B">200</text>
+<line x1="737" y1="361" x2="764" y2="361" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M764 357.5 L771 361 L764 364.5 Z" fill="#64748B"/>
+<rect x="775" y="318" width="205" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<circle cx="792" cy="338" r="9" fill="#FFFFFF" stroke="#2563EB"/>
+<text x="789" y="342" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">4</text>
+<text x="809" y="342" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#020817">B: back off or If-Match</text>
+<text x="789" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#64748B">412 / 200</text>
+<line x1="40" y1="458" x2="940" y2="458" stroke="#E2E8F0"/>
+<text x="40" y="482" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817">The condition is evaluated inside the write, at commit: two clients cannot both see 200.</text>
+<text x="40" y="502" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">Multipart: send the condition on CompleteMultipartUpload, never on CreateMultipartUpload.</text>
+</svg>
