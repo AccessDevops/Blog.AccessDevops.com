@@ -7,6 +7,7 @@
   "conditional-and-range-header-inconsistencies": true,
   "conditional-writes-if-none-match": true,
   "crc64nvme-new-integrity-default": true,
+  "delete-markers-204-does-nothing": true,
   "etag-is-not-md5-on-multipart": true,
   "incomplete-multipart-storage-leak": true,
   "intelligent-tiering-128kb-rule": true,
