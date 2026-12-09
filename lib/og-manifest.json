@@ -18,6 +18,7 @@
   "presigned-post-enforce-size-content-type": true,
   "presigned-url-leakage": true,
   "presigned-url-seven-day-ceiling": true,
+  "re-enable-versioning-null-trap": true,
   "resume-interrupted-multipart-upload": true,
   "s3-explorer-walkthrough": true,
   "s3-in-2027-egress-bill-changes": true,

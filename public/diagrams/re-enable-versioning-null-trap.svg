@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 552" width="940" height="552" role="img" aria-labelledby="t">
+<title id="t">One key across a versioning-suspended window: the null version slot is replaced by every write and a plain DELETE while suspended destroys it.</title>
+<rect width="940" height="552" fill="#FFFFFF"/>
+<text x="40" y="44" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#020817" text-anchor="start">What a versioning-suspended window leaves behind</text>
+<text x="40" y="64" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">One key, three states. The bar in accent is the null version — a slot, not a version ID.</text>
+<rect x="40" y="92" width="262" height="210" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="54" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">never versioned</text>
+<rect x="339" y="92" width="262" height="210" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="353" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">suspended, two writes</text>
+<rect x="638" y="92" width="262" height="210" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="652" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">re-enabled, one write</text>
+<rect x="60" y="132" width="222" height="54" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="74" y="155" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#020817" text-anchor="start">reports/q4.pdf</text>
+<text x="74" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">versionId null · 5 MiB</text>
+<text x="60" y="214" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Existing objects keep the null ID</text>
+<text x="60" y="232" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">when versioning is turned on.</text>
+<rect x="359" y="132" width="222" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="373" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">null · 3 MiB  (replaced)</text>
+<line x1="369" y1="153" x2="547" y2="153" stroke="#64748B" stroke-width="1"/>
+<rect x="359" y="180" width="222" height="40" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="373" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#020817" text-anchor="start">null · 7 MiB  (current)</text>
+<text x="359" y="244" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">One slot, not two versions:</text>
+<text x="359" y="262" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">the 3 MiB is gone, no marker.</text>
+<rect x="658" y="128" width="222" height="38" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="672" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#020817" text-anchor="start">new version · 5 MiB · current</text>
+<rect x="658" y="172" width="222" height="34" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="672" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">old version · 5 MiB · older</text>
+<rect x="658" y="212" width="222" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1"/>
+<text x="672" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#020817" text-anchor="start">null · 7 MiB · unprotected</text>
+<text x="658" y="268" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">3 versions, 17 825 792 B billed</text>
+<line x1="312" y1="168" x2="337" y2="168" stroke="#64748B" stroke-width="1"/>
+<path d="M329 164 L337 168 L329 172" fill="none" stroke="#64748B" stroke-width="1"/>
+<line x1="611" y1="168" x2="636" y2="168" stroke="#64748B" stroke-width="1"/>
+<path d="M628 164 L636 168 L628 172" fill="none" stroke="#64748B" stroke-width="1"/>
+<line x1="40" y1="330" x2="900" y2="330" stroke="#E2E8F0" stroke-width="1"/>
+<text x="40" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">request while versioning is suspended</text>
+<text x="430" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">effect on the null slot</text>
+<text x="760" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">measured</text>
+<text x="40" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">PUT (any size, same key)</text>
+<text x="430" y="380" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">content replaced, no new version</text>
+<text x="760" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">3 MiB → 7 MiB</text>
+<text x="40" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">DELETE (no versionId)</text>
+<text x="430" y="406" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">null version removed, marker left</text>
+<text x="760" y="406" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">0 versions, 1 marker</text>
+<text x="40" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Expiration (lifecycle)</text>
+<text x="430" y="432" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">null marker replaces the null version</text>
+<text x="760" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">documented</text>
+<line x1="40" y1="470" x2="900" y2="470" stroke="#E2E8F0" stroke-width="1"/>
+<text x="40" y="492" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Re-enabling versioning does not repair the slot: the null version stays as a noncurrent version,</text>
+<text x="40" y="510" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">billed as a whole object, until something deletes it by the literal versionId=null.</text>
+<text x="40" y="536" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="400" fill="#64748B" text-anchor="start">Measured 9 December 2026 with scripts/null-version-probe.py against SeaweedFS 4.50.</text>
+</svg>
