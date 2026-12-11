@@ -23,5 +23,6 @@
   "s3-explorer-walkthrough": true,
   "s3-in-2027-egress-bill-changes": true,
   "s3-total-cost-of-ownership": true,
+  "versioning-storage-cost-model": true,
   "welcome": true
 }

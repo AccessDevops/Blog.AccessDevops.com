@@ -191,7 +191,7 @@ def main() -> int:
 
     hits = rank(pages, keys, query, args.top)
     if not hits:
-        print("  aucun recoupement : prends la page la plus proche dans --list, ou l'accueil "
+        print("  aucun recoupement : relance avec --for \"<autres mots-clés du sujet>\", ou prends "
               "du site produit en le justifiant dans l'article", file=sys.stderr)
         return 1
     print(f"  pour « {query} » :")
