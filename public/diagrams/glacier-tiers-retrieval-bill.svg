@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" role="img" aria-label="Cost of one 10 TB restore per storage class">
+<rect width="940" height="440" fill="#FFFFFF"/>
+<text x="24" y="34" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="600" fill="#020817">One 10 TB restore, kept 7 days</text>
+<text x="24" y="55" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">us-east-1 · AWS price list published 10 December 2026 · bar length = what the restore event costs</text>
+<line x1="236.0" y1="80" x2="236.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="236.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$0</text>
+<line x1="301.0" y1="80" x2="301.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="301.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$40</text>
+<line x1="366.0" y1="80" x2="366.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="366.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$80</text>
+<line x1="431.0" y1="80" x2="431.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="431.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$120</text>
+<line x1="496.0" y1="80" x2="496.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="496.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$160</text>
+<line x1="561.0" y1="80" x2="561.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="561.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$200</text>
+<line x1="626.0" y1="80" x2="626.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="626.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$240</text>
+<line x1="691.0" y1="80" x2="691.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="691.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$280</text>
+<line x1="756.0" y1="80" x2="756.0" y2="336" stroke="#E2E8F0" stroke-width="1"/>
+<text x="756.0" y="356" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle">$320</text>
+<text x="222" y="107" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817" text-anchor="end">Glacier Instant Retrieval</text>
+<text x="222" y="122" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="end">not archived: no copy, $0.03/GB read</text>
+<rect x="236.0" y="96" width="487.5" height="26" fill="#2563EB"/>
+<line x1="236" y1="122" x2="723.5" y2="122" stroke="#020817" stroke-width="1"/>
+<text x="733.5" y="108" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817">$300.00</text>
+<text x="733.5" y="126" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">7.5 × its own month</text>
+<text x="222" y="153" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817" text-anchor="end">Glacier Flexible — standard</text>
+<text x="222" y="168" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="end">3–5 h, $0.01/GB</text>
+<rect x="236.0" y="142" width="162.5" height="26" fill="#2563EB"/>
+<rect x="398.5" y="142" width="87.2" height="26" fill="#64748B"/>
+<rect x="485.7" y="142" width="0.8" height="26" fill="#E2E8F0"/>
+<line x1="236" y1="168" x2="486.5" y2="168" stroke="#020817" stroke-width="1"/>
+<text x="496.5" y="154" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817">$154.17</text>
+<text x="496.5" y="172" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">4.3 × its own month</text>
+<text x="222" y="199" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817" text-anchor="end">Glacier Flexible — bulk</text>
+<text x="222" y="214" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="end">5–12 h, retrieval free</text>
+<rect x="236.0" y="188" width="87.2" height="26" fill="#64748B"/>
+<line x1="236" y1="214" x2="323.2" y2="214" stroke="#020817" stroke-width="1"/>
+<text x="333.2" y="200" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817">$53.67</text>
+<text x="333.2" y="218" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">1.5 × its own month</text>
+<text x="222" y="245" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817" text-anchor="end">Deep Archive — standard</text>
+<text x="222" y="260" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="end">12 h, $0.02/GB</text>
+<rect x="236.0" y="234" width="325.0" height="26" fill="#2563EB"/>
+<rect x="561.0" y="234" width="87.2" height="26" fill="#64748B"/>
+<rect x="648.2" y="234" width="0.8" height="26" fill="#E2E8F0"/>
+<line x1="236" y1="260" x2="649.0" y2="260" stroke="#020817" stroke-width="1"/>
+<text x="659.0" y="246" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817">$254.17</text>
+<text x="659.0" y="264" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">25.7 × its own month</text>
+<text x="222" y="291" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817" text-anchor="end">Deep Archive — bulk</text>
+<text x="222" y="306" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B" text-anchor="end">48 h, $0.0025/GB</text>
+<rect x="236.0" y="280" width="40.6" height="26" fill="#2563EB"/>
+<rect x="276.6" y="280" width="87.2" height="26" fill="#64748B"/>
+<line x1="236" y1="306" x2="363.8" y2="306" stroke="#020817" stroke-width="1"/>
+<text x="373.8" y="292" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817">$78.67</text>
+<text x="373.8" y="310" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">7.9 × its own month</text>
+<rect x="236" y="381" width="10" height="10" fill="#2563EB"/>
+<text x="252" y="390" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">retrieval fee, per GB</text>
+<rect x="387.4" y="381" width="10" height="10" fill="#64748B"/>
+<text x="403.4" y="390" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">restored copy, 7 days at $0.023/GB-mo</text>
+<rect x="625.2" y="381" width="10" height="10" fill="#E2E8F0"/>
+<text x="641.2" y="390" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">restore requests</text>
+<text x="24" y="420" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#020817">The archive keeps billing while the copy exists: a week of restored copies costs more than a month of archive storage.</text>
+</svg>
