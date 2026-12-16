@@ -8,6 +8,7 @@
   "conditional-writes-if-none-match": true,
   "crc64nvme-new-integrity-default": true,
   "delete-markers-204-does-nothing": true,
+  "early-deletion-minimum-durations": true,
   "etag-is-not-md5-on-multipart": true,
   "glacier-tiers-retrieval-bill": true,
   "incomplete-multipart-storage-leak": true,
