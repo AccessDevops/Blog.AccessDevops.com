@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 545" width="940" height="545" role="img" aria-label="Diagram: a recursive LIST poll every four minutes against a one-million-object bucket emits 10.8 million LIST requests a month and costs 54 dollars at AWS list prices, against 5 cents for a one-page prefix poll and 7 cents for a daily S3 Inventory.">
+  <rect width="940" height="545" fill="#FFFFFF"/>
+  <text x="40" y="46" font-family="Inter, system-ui, sans-serif" font-size="21" font-weight="700" fill="#020817">A polling script is a LIST bill</text>
+  <text x="40" y="70" font-family="Inter, system-ui, sans-serif" font-size="12.5" fill="#64748B">One bucket of 1,000,000 objects, walked every 4 minutes, priced at the AWS us-east-1 list rates of 10 December 2026</text>
+
+  <!-- mechanism row -->
+  <rect x="40" y="96" width="195" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="56" y="121" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">POLLER</text>
+  <text x="56" y="148" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#020817">Every 4 minutes</text>
+  <text x="56" y="170" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">360 walks a day</text>
+
+  <line x1="238" y1="142" x2="258" y2="142" stroke="#64748B" stroke-width="1"/>
+  <polygon points="258,138 266,142 258,146" fill="#64748B"/>
+
+  <rect x="268" y="96" width="210" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="284" y="121" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">LIST CALL</text>
+  <text x="284" y="148" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#020817">ListObjectsV2</text>
+  <text x="284" y="170" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">1,000,000 objects</text>
+
+  <line x1="481" y1="142" x2="501" y2="142" stroke="#64748B" stroke-width="1"/>
+  <polygon points="501,138 509,142 501,146" fill="#64748B"/>
+
+  <rect x="511" y="96" width="182" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="527" y="121" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">PAGES</text>
+  <text x="527" y="148" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#020817">1,000 per walk</text>
+  <text x="527" y="170" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">1,000 keys per page</text>
+
+  <line x1="696" y1="142" x2="716" y2="142" stroke="#64748B" stroke-width="1"/>
+  <polygon points="716,138 724,142 716,146" fill="#64748B"/>
+
+  <rect x="726" y="96" width="174" height="92" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="742" y="121" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">BILLED CALLS</text>
+  <text x="742" y="148" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#020817">10.8M a month</text>
+  <text x="742" y="170" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">one LIST per page</text>
+
+  <!-- result band -->
+  <rect x="40" y="212" width="860" height="56" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="40" y="212" width="4" height="56" fill="#2563EB"/>
+  <text x="64" y="238" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#020817">10,800,000 LIST requests a month  x  $0.005 per 1,000</text>
+  <text x="64" y="257" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">360 walks x 1,000 pages x 30 days, priced as Requests-Tier1</text>
+  <text x="884" y="250" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563EB">$54.00</text>
+
+  <!-- comparison -->
+  <text x="40" y="302" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#020817">The same question, three cheaper ways to ask it</text>
+
+  <rect x="40" y="318" width="270" height="150" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="56" y="342" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">FULL WALK, EVERY 4 MIN</text>
+  <text x="56" y="374" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563EB">$54.00 / month</text>
+  <text x="56" y="400" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817">10.8M LIST requests</text>
+  <text x="56" y="422" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">22.9 h a day at 229 ms per page</text>
+  <text x="56" y="444" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">measured page time on SeaweedFS</text>
+
+  <rect x="335" y="318" width="270" height="150" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="351" y="342" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">NEWEST PREFIX ONLY</text>
+  <text x="351" y="374" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#020817">$0.05 / month</text>
+  <text x="351" y="400" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817">10,800 LIST requests</text>
+  <text x="351" y="422" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">one page per poll instead of 1,000</text>
+  <text x="351" y="444" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">keys sort by date, list today only</text>
+
+  <rect x="630" y="318" width="270" height="150" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="646" y="342" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" fill="#64748B">S3 INVENTORY, DAILY</text>
+  <text x="646" y="374" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#020817">$0.07 / month</text>
+  <text x="646" y="400" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#020817">30M objects listed a month</text>
+  <text x="646" y="422" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">first report up to 48 h after setup</text>
+  <text x="646" y="444" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#64748B">does not use the List API</text>
+
+  <line x1="40" y1="492" x2="900" y2="492" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="40" y="512" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">Measured on SeaweedFS 4.50: 2,500 objects returned 3 pages in 3 HTTP requests, 687.7 ms (229.2 ms per page). Reproduce with python3 scripts/list-poll-cost.py</text>
+  <text x="40" y="529" font-family="Inter, system-ui, sans-serif" font-size="10.5" fill="#64748B">Prices: AWS S3 offer file, us-east-1, publication 2026-12-10, version 20261210175531: LIST $0.005 per 1,000, Inventory $0.0025 per million objects.</text>
+</svg>
