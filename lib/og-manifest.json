@@ -20,6 +20,7 @@
   "presigned-post-enforce-size-content-type": true,
   "presigned-url-leakage": true,
   "presigned-url-seven-day-ceiling": true,
+  "r2-and-b2-client-config": true,
   "re-enable-versioning-null-trap": true,
   "request-charges-list-is-not-free": true,
   "resume-interrupted-multipart-upload": true,
