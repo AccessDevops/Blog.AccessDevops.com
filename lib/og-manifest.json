@@ -8,6 +8,7 @@
   "conditional-and-range-header-inconsistencies": true,
   "conditional-writes-if-none-match": true,
   "crc64nvme-new-integrity-default": true,
+  "cross-account-access-confused-deputy": true,
   "delete-markers-204-does-nothing": true,
   "early-deletion-minimum-durations": true,
   "etag-is-not-md5-on-multipart": true,

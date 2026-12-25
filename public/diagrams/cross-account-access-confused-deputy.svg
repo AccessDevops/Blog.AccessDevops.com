@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 648" width="940" height="648" role="img" aria-labelledby="t">
+<title id="t">Two trust policies for one role and the condition keys a cross-account AssumeRole carries: the account as principal delegates to every identity in it, the role as principal names one; aws:SourceAccount and aws:SourceArn are absent unless a service principal makes the call.</title>
+<rect width="940" height="648" fill="#FFFFFF"/>
+<text x="24" y="32" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#020817" text-anchor="start">Who can assume the role, and which key says so</text>
+<text x="24" y="53" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Cross-account sts:AssumeRole · key availability from the IAM global condition reference, 25 Dec 2026</text>
+<rect x="24" y="74" width="436" height="198" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="40" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start">A · Principal names the account</text>
+<text x="40" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Principal: { AWS: "111122223333" }</text>
+<text x="40" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Action: sts:AssumeRole</text>
+<text x="40" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Condition: none</text>
+<text x="40" y="194" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">That account's admin grants sts:AssumeRole</text>
+<text x="40" y="210" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">to whichever user or role it creates.</text>
+<text x="40" y="236" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Delegation to the whole account, not to one identity.</text>
+<rect x="480" y="74" width="436" height="198" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="496" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start">B · Principal names one role</text>
+<text x="496" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Principal: { AWS: "…:role/audit-reader" }</text>
+<text x="496" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Condition: StringEquals</text>
+<text x="496" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">  sts:ExternalId: "c7f3…"</text>
+<text x="496" y="194" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">Only that role, and only a caller holding the</text>
+<text x="496" y="210" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">external ID the third party issued to you.</text>
+<text x="496" y="236" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Recreating the role breaks the trust: its ID changes.</text>
+<rect x="24" y="292" width="892" height="118" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<text x="40" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start">C · A service principal in a bucket policy: CloudTrail writing your bucket</text>
+<text x="40" y="342" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Principal: { Service: "cloudtrail.amazonaws.com" }</text>
+<text x="40" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">Condition: { StringEquals: { aws:SourceAccount: "111122223333" } }</text>
+<text x="40" y="388" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">Here aws:SourceAccount is present — only a call made directly by a service principal carries it.</text>
+<text x="24" y="438" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#020817" text-anchor="start">What the request context holds for a cross-account AssumeRole</text>
+<text x="24" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start">Condition key</text>
+<text x="300" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#64748B" text-anchor="start">value in the request context</text>
+<line x1="24" y1="472" x2="916" y2="472" stroke="#E2E8F0" stroke-width="1"/>
+<text x="24" y="494" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">aws:PrincipalAccount</text>
+<text x="300" y="494" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">the caller's account — present on every request</text>
+<text x="24" y="520" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">aws:PrincipalArn</text>
+<text x="300" y="520" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">the role ARN, not the assumed-role session ARN</text>
+<text x="24" y="546" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#020817" text-anchor="start">sts:ExternalId</text>
+<text x="300" y="546" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#020817" text-anchor="start">the string passed to AssumeRole, 2 to 1224 chars</text>
+<text x="24" y="572" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">aws:SourceAccount</text>
+<text x="300" y="572" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">absent — only a service-principal call carries it</text>
+<text x="24" y="598" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">aws:SourceArn</text>
+<text x="300" y="598" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">absent — only a service-principal call carries it</text>
+<line x1="24" y1="628" x2="916" y2="628" stroke="#E2E8F0" stroke-width="1"/>
+<text x="24" y="642" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Absent key: StringEquals is false, StringNotEquals matches — pair a negated guard with Null.</text>
+</svg>
